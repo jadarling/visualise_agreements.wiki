@@ -1,4 +1,4 @@
-# Document structure
+# Working out the document structure
 Different parts.  Include: 
 * execution - signifies consent - represent as ??
 * operative clauses - use article tag? 
@@ -8,4 +8,5 @@ Different parts.  Include:
 * warnings.
 
 Within the text, includes abbreviations, addresses etc. 
-Need to sort out the ordered list numbering 
+Need to sort out the ordered list numbering
+Need to work out how to replicate a table of contents.  There's something about an "outline" method on MDN.  Don't understand it.  
